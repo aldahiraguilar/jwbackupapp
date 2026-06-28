@@ -1,0 +1,52 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "JW Backup Merger" [level=1] [ref=e4]
+  - navigation "Workflow progress" [ref=e7]:
+    - list [ref=e8]:
+      - listitem [ref=e9]:
+        - generic "Upload" [ref=e10]:
+          - generic [ref=e11]: "1"
+          - generic [ref=e12]: Upload
+      - listitem [ref=e13]
+      - listitem [ref=e15]:
+        - generic "Priority" [ref=e16]:
+          - generic [ref=e17]: "2"
+          - generic [ref=e18]: Priority
+      - listitem [ref=e19]
+      - listitem [ref=e21]:
+        - generic "Merge" [ref=e22]:
+          - generic [ref=e23]: "3"
+          - generic [ref=e24]: Merge
+      - listitem [ref=e25]
+      - listitem [ref=e27]:
+        - generic "Review" [ref=e28]:
+          - generic [ref=e29]: "4"
+          - generic [ref=e30]: Review
+      - listitem [ref=e31]
+      - listitem [ref=e33]:
+        - generic "Export" [ref=e34]:
+          - generic [ref=e35]: "5"
+          - generic [ref=e36]: Export
+  - main [ref=e37]:
+    - generic [ref=e38]:
+      - button "Drop .jwlibrary files here or click to select" [active] [ref=e39] [cursor=pointer]:
+        - paragraph [ref=e42]: Drop .jwlibrary files here, or click to select
+      - generic [ref=e43]:
+        - heading "Loaded Devices" [level=2] [ref=e44]
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - generic [ref=e47]: iPhone
+            - generic [ref=e48]: UserdataBackup_2026-06-27_iPhone.jwlibrary
+            - generic [ref=e49]: 3.7 MB
+          - button "Remove iPhone" [ref=e50] [cursor=pointer]: Remove
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - generic [ref=e53]: MXMXL4243F04
+            - generic [ref=e54]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+            - generic [ref=e55]: 4.0 MB
+          - button "Remove MXMXL4243F04" [ref=e56] [cursor=pointer]: Remove
+      - button "Continue to Priority" [ref=e57] [cursor=pointer]
+  - status "success notification" [ref=e59]:
+    - generic [ref=e60]: ✓
+    - generic [ref=e61]: 2 file(s) loaded
+    - button "Dismiss notification" [ref=e62] [cursor=pointer]: ✕

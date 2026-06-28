@@ -1,0 +1,23 @@
+<h2>Merge in Progress</h2>
+
+@if (error(); as err) {
+  <app-notification-banner type="error" [message]="err" />
+}
+
+<div class="card card--elevated progress-card">
+  @if (progress(); as p) {
+    <div class="progress-container">
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" [style.width.%]="p.percent"></div>
+      </div>
+      <span class="progress-label">{{ p.phase }}</span>
+      @if (p.currentDevice) {
+        <span class="progress-detail">Processing: {{ p.currentDevice }}</span>
+      }
+    </div>
+  } @else {
+    @if (!error()) {
+      <p class="starting-text">Preparing merge…</p>
+    }
+  }
+</div>

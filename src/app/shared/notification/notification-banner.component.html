@@ -1,0 +1,10 @@
+<div class="notification-banner notification-banner--{{ type() }}"
+     role="alert">
+  <span class="notification-banner__icon" aria-hidden="true">{{ getIcon() }}</span>
+  <span class="notification-banner__message">{{ message() }}</span>
+  @if (dismissible()) {
+    <button class="notification-banner__dismiss"
+            (click)="dismissed.emit()"
+            aria-label="Dismiss notification">✕</button>
+  }
+</div>

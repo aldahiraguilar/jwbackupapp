@@ -1,0 +1,52 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "JW Backup Merger" [level=1] [ref=e4]
+  - navigation "Workflow progress" [ref=e7]:
+    - list [ref=e8]:
+      - listitem [ref=e9]:
+        - generic "Upload" [ref=e10]:
+          - generic [ref=e11]: ✓
+          - generic [ref=e12]: Upload
+      - listitem [ref=e13]
+      - listitem [ref=e15]:
+        - generic "Priority" [ref=e16]:
+          - generic [ref=e17]: ✓
+          - generic [ref=e18]: Priority
+      - listitem [ref=e19]
+      - listitem [ref=e21]:
+        - generic "Merge" [ref=e22]:
+          - generic [ref=e23]: ✓
+          - generic [ref=e24]: Merge
+      - listitem [ref=e25]
+      - listitem [ref=e27]:
+        - generic "Review" [ref=e28]:
+          - generic [ref=e29]: "4"
+          - generic [ref=e30]: Review
+      - listitem [ref=e31]
+      - listitem [ref=e33]:
+        - generic "Export" [ref=e34]:
+          - generic [ref=e35]: "5"
+          - generic [ref=e36]: Export
+  - main [ref=e37]:
+    - generic [ref=e898]:
+      - heading "Export Merged Backup" [level=2] [ref=e899]
+      - generic [ref=e900]:
+        - generic [ref=e901]:
+          - generic [ref=e902]: "2577"
+          - generic [ref=e903]: Notes Merged
+        - generic [ref=e904]:
+          - generic [ref=e905]: "45492"
+          - generic [ref=e906]: Highlights Merged
+        - generic [ref=e907]:
+          - generic [ref=e908]: "-11"
+          - generic [ref=e909]: Bookmarks Merged
+        - generic [ref=e910]:
+          - generic [ref=e911]: "40"
+          - generic [ref=e912]: Conflicts Resolved
+        - generic [ref=e913]:
+          - generic [ref=e914]: "2"
+          - generic [ref=e915]: Devices Merged
+      - generic [ref=e916]:
+        - button "Start Over" [ref=e917] [cursor=pointer]
+        - button "Download Merged Backup" [ref=e918] [cursor=pointer]
+      - paragraph [ref=e919]: Your data never left your device. All processing was done entirely in your browser.

@@ -1,0 +1,55 @@
+<h2>Export Merged Backup</h2>
+
+@if (exportError(); as err) {
+  <app-notification-banner type="error" [message]="err" [dismissible]="true"
+    (dismissed)="exportError.set(null)" />
+}
+
+@if (mergeResult(); as result) {
+  <div class="stats-grid">
+    <div class="stat-card">
+      <span class="stat-value">{{ result.stats.notesMerged }}</span>
+      <span class="stat-label">Notes Merged</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value">{{ result.stats.userMarksMerged }}</span>
+      <span class="stat-label">Highlights Merged</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value">{{ result.stats.bookmarksMerged }}</span>
+      <span class="stat-label">Bookmarks Merged</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value">{{ result.stats.notesConflicted + result.stats.userMarksConflicted + result.stats.bookmarksConflicted }}</span>
+      <span class="stat-label">Conflicts Resolved</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value">{{ deviceCount() }}</span>
+      <span class="stat-label">Devices Merged</span>
+    </div>
+  </div>
+}
+
+<div class="actions">
+  <button class="btn btn-secondary" (click)="onStartOver()">
+    Start Over
+  </button>
+
+  @if (downloadState() === 'idle') {
+    <button class="btn btn-primary" (click)="onDownload()">
+      Download Merged Backup
+    </button>
+  } @else if (downloadState() === 'downloading') {
+    <button class="btn btn-primary btn-loading" disabled aria-busy="true">
+      Preparing download…
+    </button>
+  } @else {
+    <div class="success-message">
+      &#10003; Download started successfully!
+    </div>
+  }
+</div>
+
+<p class="privacy-note">
+  Your data never left your device. All processing was done entirely in your browser.
+</p>

@@ -1,0 +1,27 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "JW Backup Merger" [level=1] [ref=e4]
+  - main [ref=e5]:
+    - generic [ref=e28]:
+      - heading "Device Priority" [level=2] [ref=e29]
+      - paragraph [ref=e30]: Devices with higher priority (lower number) win conflicts automatically.
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - generic [ref=e33]: "1"
+          - generic [ref=e34]:
+            - generic [ref=e35]: MXMXL4243F04
+            - generic [ref=e36]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+          - generic [ref=e37]:
+            - button "Move MXMXL4243F04 up" [disabled] [ref=e38]: ▲
+            - button "Move MXMXL4243F04 down" [ref=e39] [cursor=pointer]: ▼
+        - generic [ref=e40]:
+          - generic [ref=e41]: "2"
+          - generic [ref=e42]:
+            - generic [ref=e43]: IPHONE_DEVICE2
+            - generic [ref=e44]: UserdataBackup_DEVICE2_FAKE.jwlibrary
+          - generic [ref=e45]:
+            - button "Move IPHONE_DEVICE2 up" [ref=e46] [cursor=pointer]: ▲
+            - button "Move IPHONE_DEVICE2 down" [disabled] [ref=e47]: ▼
+      - generic [ref=e48]:
+        - button "Back" [ref=e49] [cursor=pointer]
+        - button "Start Merge" [ref=e50] [cursor=pointer]

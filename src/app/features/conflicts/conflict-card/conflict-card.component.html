@@ -1,0 +1,46 @@
+<div class="conflict-card"
+     [class.is-resolved]="conflict().resolvedVersionIndex !== null"
+     [class.is-unresolved]="conflict().resolvedVersionIndex === null">
+  <div class="card-header">
+    <span class="type-badge" [class]="conflict().type">
+      {{ typeLabel(conflict().type) }}
+    </span>
+    <span class="entity-id">{{ conflict().entityGuid }}</span>
+    @if (conflict().resolvedVersionIndex !== null) {
+      <span class="resolved-badge">Resolved</span>
+    }
+  </div>
+
+  <div class="versions-row">
+    @for (version of conflict().versions; track $index; let idx = $index) {
+      <div class="version-card"
+           [class.selected]="conflict().resolvedVersionIndex === idx"
+           tabindex="0"
+           role="button"
+           [attr.aria-label]="'Select version from ' + version.sourceDeviceName + ' for ' + typeLabel(conflict().type) + ' conflict'"
+           (click)="selectVersion(idx)"
+           (keydown.enter)="selectVersion(idx)"
+           (keydown.space)="selectVersion(idx); $event.preventDefault()">
+        @if (conflict().resolvedVersionIndex === idx) {
+          <div class="checkmark" aria-label="Selected">&#10003;</div>
+        }
+
+        <div class="version-header">
+          <span class="device-name">{{ version.sourceDeviceName }}</span>
+          <span class="last-modified">{{ formatDate(version.lastModified) }}</span>
+        </div>
+
+        <div class="version-preview">
+          {{ getPreview(version.data, conflict().type) }}
+        </div>
+
+        <button class="select-btn"
+                [disabled]="conflict().resolvedVersionIndex === idx"
+                (click)="selectVersion(idx); $event.stopPropagation()"
+                [attr.aria-label]="'Use version from ' + version.sourceDeviceName + ' for ' + typeLabel(conflict().type)">
+          {{ conflict().resolvedVersionIndex === idx ? 'Selected' : 'Use this version' }}
+        </button>
+      </div>
+    }
+  </div>
+</div>

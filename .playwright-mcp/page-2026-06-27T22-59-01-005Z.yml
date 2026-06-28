@@ -1,0 +1,34 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "JW Backup Merger" [level=1] [ref=e4]
+  - main [ref=e5]:
+    - generic [ref=e6]:
+      - button "Drop .jwlibrary files here or click to select" [active] [ref=e7] [cursor=pointer]:
+        - paragraph [ref=e10]: Drop .jwlibrary files here, or click to select
+      - generic [ref=e11]:
+        - heading "Loaded Devices" [level=2] [ref=e12]
+        - generic [ref=e13]:
+          - generic [ref=e14]:
+            - generic [ref=e15]: MXMXL4243F04
+            - generic [ref=e16]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+            - generic [ref=e17]: 4.0 MB
+          - button "Remove MXMXL4243F04" [ref=e18] [cursor=pointer]: Remove
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]: MXMXL4243F04
+            - generic [ref=e22]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+            - generic [ref=e23]: 4.0 MB
+          - button "Remove MXMXL4243F04" [ref=e24] [cursor=pointer]: Remove
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: MXMXL4243F04
+            - generic [ref=e28]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+            - generic [ref=e29]: 4.0 MB
+          - button "Remove MXMXL4243F04" [ref=e30] [cursor=pointer]: Remove
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - generic [ref=e33]: MXMXL4243F04
+            - generic [ref=e34]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+            - generic [ref=e35]: 4.0 MB
+          - button "Remove MXMXL4243F04" [ref=e36] [cursor=pointer]: Remove
+      - button "Continue to Priority" [ref=e37] [cursor=pointer]

@@ -1,0 +1,8 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "JW Backup Merger" [level=1] [ref=e4]
+  - main [ref=e5]:
+    - generic [ref=e77]:
+      - heading "Merge in Progress" [level=2] [ref=e78]
+      - alert [ref=e79]: table Location has no column named DocumentId
+      - generic [ref=e83]: Merging locations

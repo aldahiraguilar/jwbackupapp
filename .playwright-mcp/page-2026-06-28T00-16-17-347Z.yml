@@ -1,0 +1,53 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "JW Backup Merger" [level=1] [ref=e4]
+  - navigation "Workflow progress" [ref=e7]:
+    - list [ref=e8]:
+      - listitem [ref=e9]:
+        - generic "Upload" [ref=e10]:
+          - generic [ref=e11]: "1"
+          - generic [ref=e12]: Upload
+      - listitem [ref=e13]
+      - listitem [ref=e15]:
+        - generic "Priority" [ref=e16]:
+          - generic [ref=e17]: "2"
+          - generic [ref=e18]: Priority
+      - listitem [ref=e19]
+      - listitem [ref=e21]:
+        - generic "Merge" [ref=e22]:
+          - generic [ref=e23]: "3"
+          - generic [ref=e24]: Merge
+      - listitem [ref=e25]
+      - listitem [ref=e27]:
+        - generic "Review" [ref=e28]:
+          - generic [ref=e29]: "4"
+          - generic [ref=e30]: Review
+      - listitem [ref=e31]
+      - listitem [ref=e33]:
+        - generic "Export" [ref=e34]:
+          - generic [ref=e35]: "5"
+          - generic [ref=e36]: Export
+  - main [ref=e37]:
+    - generic [ref=e63]:
+      - heading "Device Priority" [level=2] [ref=e64]
+      - paragraph [ref=e65]: Devices with higher priority (lower number) win conflicts automatically.
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e68]: "1"
+          - generic [ref=e69]:
+            - generic [ref=e70]: iPhone
+            - generic [ref=e71]: UserdataBackup_2026-06-27_iPhone.jwlibrary
+          - generic [ref=e72]:
+            - button "Move iPhone up" [disabled] [ref=e73]: ▲
+            - button "Move iPhone down" [ref=e74] [cursor=pointer]: ▼
+        - generic [ref=e75]:
+          - generic [ref=e76]: "2"
+          - generic [ref=e77]:
+            - generic [ref=e78]: MXMXL4243F04
+            - generic [ref=e79]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+          - generic [ref=e80]:
+            - button "Move MXMXL4243F04 up" [ref=e81] [cursor=pointer]: ▲
+            - button "Move MXMXL4243F04 down" [disabled] [ref=e82]: ▼
+      - generic [ref=e83]:
+        - button "Back" [ref=e84] [cursor=pointer]
+        - button "Start Merge" [ref=e85] [cursor=pointer]

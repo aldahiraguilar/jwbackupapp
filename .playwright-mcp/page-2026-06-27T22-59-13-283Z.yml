@@ -1,0 +1,8 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "JW Backup Merger" [level=1] [ref=e4]
+  - main [ref=e5]:
+    - generic [ref=e77]:
+      - heading "Merge in Progress" [level=2] [ref=e78]
+      - alert [ref=e79]: "CompileError: WebAssembly.instantiate(): expected magic word 00 61 73 6d, found 3c 21 44 4f @+0"
+      - generic [ref=e82]: Initializing SQL engine

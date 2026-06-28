@@ -1,0 +1,39 @@
+<h2 id="conflicts-heading" tabindex="-1">Review Conflicts ({{ unresolvedConflicts().length }} remaining)</h2>
+
+<div class="resolution-progress">
+  <div class="resolution-bar-track">
+    <div class="resolution-bar-fill" [style.width.%]="resolutionPercent()"></div>
+  </div>
+  <div class="resolution-label">
+    {{ resolvedCount() }} of {{ totalConflicts() }} resolved
+  </div>
+</div>
+
+@if (unresolvedConflicts().length > 0) {
+  <button class="btn btn-primary" (click)="onResolveAllByDate()">
+    ✓ Resolve all by most recent date
+  </button>
+}
+
+<div class="conflict-list">
+  @for (conflict of conflicts(); track conflict.id) {
+    <app-conflict-card #conflictCardRef
+      [conflict]="conflict"
+      (resolved)="onResolved($event)" />
+  }
+</div>
+
+@if (conflicts().length === 0) {
+  <p class="no-conflicts">No conflicts to review.</p>
+}
+
+<div class="actions">
+  <button class="btn btn-secondary" (click)="onBackToUpload()">
+    Back to Upload
+  </button>
+  <button class="btn btn-primary"
+          [disabled]="!canExport()"
+          (click)="onContinueToExport()">
+    Continue to Export
+  </button>
+</div>

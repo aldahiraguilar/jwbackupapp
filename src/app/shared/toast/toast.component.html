@@ -1,0 +1,13 @@
+<div class="toast-region">
+  @for (toast of toastService.toasts(); track toast.id) {
+    <div class="toast toast--{{ toast.type }}"
+         [attr.role]="getRole(toast.type)"
+         [attr.aria-label]="toast.type + ' notification'">
+      <span class="toast__icon" aria-hidden="true">{{ getIcon(toast.type) }}</span>
+      <span class="toast__message">{{ toast.message }}</span>
+      <button class="toast__dismiss"
+              (click)="toastService.dismiss(toast.id)"
+              aria-label="Dismiss notification">✕</button>
+    </div>
+  }
+</div>

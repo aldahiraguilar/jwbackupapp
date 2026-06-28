@@ -1,0 +1,9 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "JW Backup Merger" [level=1] [ref=e4]
+  - main [ref=e5]:
+    - generic [ref=e6]:
+      - button "Drop .jwlibrary files here or click to select" [ref=e7] [cursor=pointer]:
+        - paragraph [ref=e8]: Drop .jwlibrary files here, or click to select
+      - generic [ref=e9]:
+        - button "Continue to Priority" [disabled]

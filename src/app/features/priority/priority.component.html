@@ -1,0 +1,35 @@
+<h2>Device Priority</h2>
+<p class="hint">Devices with higher priority (lower number) win conflicts automatically.</p>
+
+<div class="device-list">
+  @for (device of devices(); track device.id; let idx = $index) {
+    <div class="device-item">
+      <span class="priority-badge">{{ device.priority }}</span>
+
+      <div class="device-info">
+        <span class="device-name">{{ device.deviceName }}</span>
+        <span class="file-name">{{ device.fileName }}</span>
+      </div>
+
+      <div class="reorder-buttons">
+        <button class="reorder-btn"
+                [disabled]="idx === 0"
+                (click)="moveUp(idx)"
+                aria-label="Move {{ device.deviceName }} up">
+          ▲
+        </button>
+        <button class="reorder-btn"
+                [disabled]="idx === devices().length - 1"
+                (click)="moveDown(idx)"
+                aria-label="Move {{ device.deviceName }} down">
+          ▼
+        </button>
+      </div>
+    </div>
+  }
+</div>
+
+<div class="actions">
+  <button class="btn btn-secondary" (click)="goBack()">Back</button>
+  <button class="btn btn-primary" (click)="startMerge()">Start Merge</button>
+</div>

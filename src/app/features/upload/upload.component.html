@@ -1,0 +1,51 @@
+<div class="drop-zone"
+     [class.drag-over]="isDragOver()"
+     [class.btn-loading]="isLoading()"
+     (dragover)="onDragOver($event)"
+     (dragleave)="onDragLeave($event)"
+     (drop)="onDrop($event)"
+     (click)="onClickUpload()"
+     role="button"
+     tabindex="0"
+     (keydown.enter)="onClickUpload()"
+     (keydown.space)="onClickUpload()"
+     aria-label="Drop .jwlibrary files here or click to select"
+     [attr.aria-busy]="isLoading()">
+
+  @if (isLoading()) {
+    <p class="loading-text">Parsing backup files…</p>
+  } @else {
+    <p class="drop-text">Drop .jwlibrary files here, or click to select</p>
+  }
+</div>
+
+@if (persistentError(); as error) {
+  <app-notification-banner type="error" [message]="error" [dismissible]="true"
+    (dismissed)="persistentError.set(null)" />
+}
+
+@if (devices().length > 0) {
+  <div class="device-list">
+    <h2>Loaded Devices</h2>
+    @for (device of devices(); track device.id) {
+      <div class="device-item">
+        <div class="device-info">
+          <span class="device-name">{{ device.deviceName }}</span>
+          <span class="file-name">{{ device.fileName }}</span>
+          <span class="file-size">{{ formatFileSize(device.fileSize) }}</span>
+        </div>
+        <button class="remove-btn" (click)="removeDevice(device.id)" aria-label="Remove {{ device.deviceName }}">Remove</button>
+      </div>
+    }
+  </div>
+}
+
+<div class="actions">
+  <button class="btn btn-primary"
+          [class.btn-loading]="isLoading()"
+          [disabled]="!canProceedToMerge() || isLoading()"
+          [attr.aria-busy]="isLoading()"
+          (click)="onContinue()">
+    Continue to Priority
+  </button>
+</div>

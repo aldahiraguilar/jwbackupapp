@@ -1,0 +1,8 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "JW Backup Merger" [level=1] [ref=e4]
+  - main [ref=e5]:
+    - generic [ref=e51]:
+      - heading "Merge in Progress" [level=2] [ref=e52]
+      - alert [ref=e53]: "NOT NULL constraint failed: Location.BookNumber"
+      - generic [ref=e57]: Merging locations

@@ -1,0 +1,10 @@
+[   20740ms] [ERROR] wasm streaming compile failed: TypeError: Failed to execute 'compile' on 'WebAssembly': HTTP status code is not ok @ http://localhost:4200/@fs/C:/src/personalProjects/jwbackupapp/.angular/cache/21.2.17/jwbackupapp/vite/deps/sql__js.js?v=587426c0:601
+[   20740ms] [ERROR] falling back to ArrayBuffer instantiation @ http://localhost:4200/@fs/C:/src/personalProjects/jwbackupapp/.angular/cache/21.2.17/jwbackupapp/vite/deps/sql__js.js?v=587426c0:601
+[   20749ms] [ERROR] failed to asynchronously prepare wasm: CompileError: WebAssembly.instantiate(): expected magic word 00 61 73 6d, found 3c 21 44 4f @+0 @ http://localhost:4200/@fs/C:/src/personalProjects/jwbackupapp/.angular/cache/21.2.17/jwbackupapp/vite/deps/sql__js.js?v=587426c0:592
+[   20749ms] [ERROR] Aborted(CompileError: WebAssembly.instantiate(): expected magic word 00 61 73 6d, found 3c 21 44 4f @+0) @ http://localhost:4200/@fs/C:/src/personalProjects/jwbackupapp/.angular/cache/21.2.17/jwbackupapp/vite/deps/sql__js.js?v=587426c0:571
+[   20749ms] RuntimeError: Aborted(CompileError: WebAssembly.instantiate(): expected magic word 00 61 73 6d, found 3c 21 44 4f @+0). Build with -sASSERTIONS for more info.
+    at Ja (http://localhost:4200/@fs/C:/src/personalProjects/jwbackupapp/.angular/cache/21.2.17/jwbackupapp/vite/deps/sql__js.js?v=587426c0:574:17)
+    at Na (http://localhost:4200/@fs/C:/src/personalProjects/jwbackupapp/.angular/cache/21.2.17/jwbackupapp/vite/deps/sql__js.js?v=587426c0:593:63)
+    at async http://localhost:4200/@fs/C:/src/personalProjects/jwbackupapp/.angular/cache/21.2.17/jwbackupapp/vite/deps/sql__js.js?v=587426c0:2111:21
+[   60903ms] [LOG] Angular is running in development mode. @ http://localhost:4200/@fs/C:/src/personalProjects/jwbackupapp/.angular/cache/21.2.17/jwbackupapp/vite/deps/chunk-OZGJ2A2N.js?v=587426c0:14477
+[   63754ms] [LOG] Angular is running in development mode. @ http://localhost:4200/@fs/C:/src/personalProjects/jwbackupapp/.angular/cache/21.2.17/jwbackupapp/vite/deps/chunk-OZGJ2A2N.js?v=587426c0:14477

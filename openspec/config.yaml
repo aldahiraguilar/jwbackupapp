@@ -1,0 +1,78 @@
+# openspec/config.yaml
+# SDD project configuration — jwbackupapp
+# Generated: 2026-06-27
+# Mode: openspec
+
+project:
+  name: jwbackupapp
+  description: >
+    JW Backup App — a 100% client-side Angular SPA for managing JW Library
+    backup workflows. No backend. All processing happens in the browser.
+  type: spa
+  status: greenfield
+  created: "2026-06-27"
+
+stack:
+  framework: Angular
+  framework_version: "20+"
+  language: TypeScript
+  rendering: client-side-only
+  backend: none
+  styling: TBD  # to be decided during explore phase (CSS / SCSS / Tailwind)
+  state_management: TBD  # signals-first; NgRx Signal Store if complexity warrants
+  router: Angular Router (built-in)
+  platform: browser
+
+conventions:
+  components: standalone
+  change_detection: OnPush
+  reactivity: signals  # input(), output(), computed(), effect()
+  control_flow: modern  # @if / @for / @switch (not *ngIf / *ngFor)
+  forms: typed-reactive  # FormBuilder with typed generics
+  imports: standalone-only  # no NgModules
+  selector_prefix: app
+
+testing:
+  strict_tdd: true
+  runner: Karma
+  framework: Jasmine
+  command: "ng test"
+  command_ci: "ng test --watch=false --browsers=ChromeHeadless"
+  coverage: true
+  coverage_command: "ng test --coverage"
+  layers:
+    unit:
+      enabled: true
+      tool: Jasmine + Karma
+      scope: components, services, pipes, guards, resolvers
+    integration:
+      enabled: true
+      tool: Jasmine + Karma (TestBed)
+      scope: component + template interactions, routing
+    e2e:
+      enabled: false  # no e2e runner configured yet; revisit after scaffold
+      tool: TBD
+  notes: >
+    Angular CLI generates spec files by default. Every generated artifact
+    must ship with a corresponding .spec.ts. Strict TDD is enforced: tests
+    are written or updated before implementation logic is accepted.
+
+persistence:
+  mode: openspec
+  artifact_root: openspec/
+  changes_dir: openspec/changes/
+  system_dir: openspec/system/
+  decisions_dir: openspec/decisions/
+
+sdd:
+  version: "3.0"
+  phase_order:
+    - explore
+    - propose
+    - spec
+    - design
+    - tasks
+    - apply
+    - verify
+    - archive
+  skill_registry: .atl/skill-registry.md

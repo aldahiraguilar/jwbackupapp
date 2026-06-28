@@ -1,0 +1,196 @@
+:host {
+  display: block;
+  margin-bottom: 1rem;
+  animation: fade-in 0.3s ease;
+}
+
+.conflict-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  overflow: hidden;
+  transition: box-shadow var(--transition-fast);
+}
+
+.conflict-card.is-unresolved {
+  box-shadow: var(--shadow-sm);
+}
+
+.conflict-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.conflict-card.is-resolved {
+  border-color: var(--color-success);
+  background: var(--color-success-bg);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--color-primary-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.is-resolved .card-header {
+  background: var(--color-success-bg);
+}
+
+.type-badge {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.type-badge.note {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.type-badge.usermark {
+  background: #FFF3E0;
+  color: #E65100;
+}
+
+.type-badge.bookmark {
+  background: #E3F2FD;
+  color: #1565C0;
+}
+
+.entity-id {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  font-family: monospace;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.resolved-badge {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-success);
+  background: rgba(34, 197, 94, 0.1);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-sm);
+}
+
+/* ── Versions: side-by-side on desktop, stacked on mobile ── */
+
+.versions-row {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+}
+
+.version-card {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  padding: 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: border-color var(--transition-fast),
+              background var(--transition-fast),
+              box-shadow var(--transition-fast);
+}
+
+.version-card:hover:not(.selected) {
+  border-color: var(--color-primary);
+  background: var(--color-primary-bg);
+  box-shadow: var(--shadow-sm);
+}
+
+.version-card:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.version-card.selected {
+  border-color: var(--color-success);
+  background: var(--color-success-bg);
+  cursor: default;
+}
+
+.checkmark {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.4rem;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--color-success);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.version-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.device-name {
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+.last-modified {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+.version-preview {
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  line-height: var(--line-height-relaxed);
+  overflow: hidden;
+  word-break: break-word;
+}
+
+.select-btn {
+  margin-top: auto;
+  padding: 0.4rem 0.75rem;
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: opacity var(--transition-fast);
+  width: 100%;
+}
+
+.select-btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.select-btn:disabled {
+  background: var(--color-success);
+  cursor: default;
+  opacity: 0.8;
+}
+
+/* ── Responsive: stack versions on mobile (<640px) ──── */
+
+@media (max-width: 640px) {
+  .versions-row {
+    flex-direction: column;
+  }
+}

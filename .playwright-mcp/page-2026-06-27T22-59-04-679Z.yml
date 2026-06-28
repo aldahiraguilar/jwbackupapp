@@ -1,0 +1,43 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "JW Backup Merger" [level=1] [ref=e4]
+  - main [ref=e5]:
+    - generic [ref=e38]:
+      - heading "Device Priority" [level=2] [ref=e39]
+      - paragraph [ref=e40]: Devices with higher priority (lower number) win conflicts automatically.
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - generic [ref=e43]: "1"
+          - generic [ref=e44]:
+            - generic [ref=e45]: MXMXL4243F04
+            - generic [ref=e46]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+          - generic [ref=e47]:
+            - button "Move MXMXL4243F04 up" [disabled] [ref=e48]: ▲
+            - button "Move MXMXL4243F04 down" [ref=e49] [cursor=pointer]: ▼
+        - generic [ref=e50]:
+          - generic [ref=e51]: "2"
+          - generic [ref=e52]:
+            - generic [ref=e53]: MXMXL4243F04
+            - generic [ref=e54]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+          - generic [ref=e55]:
+            - button "Move MXMXL4243F04 up" [ref=e56] [cursor=pointer]: ▲
+            - button "Move MXMXL4243F04 down" [ref=e57] [cursor=pointer]: ▼
+        - generic [ref=e58]:
+          - generic [ref=e59]: "3"
+          - generic [ref=e60]:
+            - generic [ref=e61]: MXMXL4243F04
+            - generic [ref=e62]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+          - generic [ref=e63]:
+            - button "Move MXMXL4243F04 up" [ref=e64] [cursor=pointer]: ▲
+            - button "Move MXMXL4243F04 down" [ref=e65] [cursor=pointer]: ▼
+        - generic [ref=e66]:
+          - generic [ref=e67]: "4"
+          - generic [ref=e68]:
+            - generic [ref=e69]: MXMXL4243F04
+            - generic [ref=e70]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+          - generic [ref=e71]:
+            - button "Move MXMXL4243F04 up" [ref=e72] [cursor=pointer]: ▲
+            - button "Move MXMXL4243F04 down" [disabled] [ref=e73]: ▼
+      - generic [ref=e74]:
+        - button "Back" [ref=e75] [cursor=pointer]
+        - button "Start Merge" [ref=e76] [cursor=pointer]

@@ -1,0 +1,27 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "JW Backup Merger" [level=1] [ref=e4]
+  - main [ref=e5]:
+    - generic [ref=e26]:
+      - heading "Device Priority" [level=2] [ref=e27]
+      - paragraph [ref=e28]: Devices with higher priority (lower number) win conflicts automatically.
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e31]: "1"
+          - generic [ref=e32]:
+            - generic [ref=e33]: MXMXL4243F04
+            - generic [ref=e34]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+          - generic [ref=e35]:
+            - button "Move MXMXL4243F04 up" [disabled] [ref=e36]: ▲
+            - button "Move MXMXL4243F04 down" [ref=e37] [cursor=pointer]: ▼
+        - generic [ref=e38]:
+          - generic [ref=e39]: "2"
+          - generic [ref=e40]:
+            - generic [ref=e41]: MXMXL4243F04
+            - generic [ref=e42]: UserdataBackup_2026-06-27_MXMXL4243F04.jwlibrary
+          - generic [ref=e43]:
+            - button "Move MXMXL4243F04 up" [ref=e44] [cursor=pointer]: ▲
+            - button "Move MXMXL4243F04 down" [disabled] [ref=e45]: ▼
+      - generic [ref=e46]:
+        - button "Back" [ref=e47] [cursor=pointer]
+        - button "Start Merge" [ref=e48] [cursor=pointer]

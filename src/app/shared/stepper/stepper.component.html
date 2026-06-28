@@ -1,0 +1,28 @@
+<nav aria-label="Workflow progress" class="stepper">
+  <ol class="stepper__list">
+    @for (label of steps; track label; let idx = $index) {
+      @if (idx > 0) {
+        <li class="stepper__connector-wrapper" aria-hidden="true">
+          <span class="stepper__connector"
+                [class.stepper__connector--completed]="stepStates()[idx - 1] === 'completed'"></span>
+        </li>
+      }
+      <li class="stepper__step"
+          [class.stepper__step--current]="stepStates()[idx] === 'current'"
+          [class.stepper__step--completed]="stepStates()[idx] === 'completed'"
+          [attr.aria-current]="stepStates()[idx] === 'current' ? 'step' : null">
+        <span class="stepper__step-content" [title]="label">
+          <span class="stepper__step-number"
+                aria-hidden="true">
+            @if (stepStates()[idx] === 'completed') {
+              &#10003;
+            } @else {
+              {{ idx + 1 }}
+            }
+          </span>
+          <span class="stepper__step-label">{{ label }}</span>
+        </span>
+      </li>
+    }
+  </ol>
+</nav>

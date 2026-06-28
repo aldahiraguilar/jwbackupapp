@@ -1,0 +1,13 @@
+<header class="app-header">
+  <h1 class="app-title">{{ title }}</h1>
+</header>
+
+<div class="app-stepper-slot">
+  <app-stepper [stepIndex]="currentStep()" />
+</div>
+
+<main class="app-main">
+  <router-outlet />
+</main>
+
+<app-toast />
