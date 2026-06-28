@@ -7,7 +7,9 @@
     "build": "ng build",
     "build:prod": "ng build --base-href /jwbackupapp/",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "npm run build && wrangler dev"
   },
   "prettier": {
     "printWidth": 100,
@@ -42,6 +44,7 @@
     "@types/sql.js": "^1.4.11",
     "jsdom": "^27.1.0",
     "typescript": "~5.9.2",
-    "vitest": "^4.0.8"
+    "vitest": "^4.0.8",
+    "wrangler": "^4.105.0"
   }
 }
